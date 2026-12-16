@@ -17,7 +17,7 @@
 | Project Name       | Language   | Progress         |
 |------------------- |------------|------------------|
 | Neural Network     | Python     | ✅ Finished      |
-| Match Predictor| Python     | ❌ Scrapped      |
+| Match Predictor| Python     | ✅ Finished      |
 | SPDRUN             | TypeScript | ⚠️ On hold       |
 
 
